@@ -1,0 +1,51 @@
+id = "SP-043"
+name = "SP-043 Counter service (invented demo data)"
+
+# Roles (B00), with a project-defined role: a tester comments, resolves questions and
+# signs off extra steps, nothing else.
+[members]
+kevin = ["pm", "developer"]
+dara = ["pm"]
+anna = ["developer"]
+chen = ["tester"]
+
+[roles.tester]
+can = ["comment.added", "question.resolved", "step.signed_off"]
+
+# Process customisation (C01): renamed blocktest, no manual test, an extra spec step.
+[process]
+labels = { blocktest = "Component test" }
+skip = ["manual"]
+
+[[process.extra]]
+key = "security"
+label = "Security review"
+level = "spec"
+after = "self_review"
+role = "developer"
+
+# Extra fields (C01), read from the front matter of stories and specs.
+[[fields]]
+key = "priority"
+label = "Priority"
+on = "story"
+type = "choice"
+choices = ["high", "medium", "low"]
+
+[[fields]]
+key = "component"
+label = "Component"
+on = "spec"
+type = "text"
+show_on_board = true
+
+[[code_repos]]
+name = "sp043-code"
+url = "https://github.com/kevintianbalance/sp043-code.git"
+github = "kevintianbalance/sp043-code"
+branch = "main"
+test_paths = ["blocktest/"]
+
+[code_repos.checks]
+unit = "unit-tests"
+blocktest = "blocktest"
