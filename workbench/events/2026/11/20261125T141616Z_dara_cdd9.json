@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-25T14:16:16Z",
+  "based_on": {
+    "blob": "8e57a180eb1748e39da840be7d8f2c2026e96b06",
+    "path": "stories/US-01-counter-reset.md"
+  },
+  "by": "dara",
+  "data": {
+    "criteria": {
+      "AC1": "0b60c2267a853339a87e5386ea02bf8807f9760b"
+    }
+  },
+  "id": "20261125T141616Z_dara_cdd9",
+  "identity": "picker",
+  "project": "SP-043",
+  "target": "US-01",
+  "type": "story.ready"
+}
