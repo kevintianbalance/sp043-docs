@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-28T14:16:16Z",
+  "based_on": {
+    "blob": "7990c2d186a1f44c91ebf9eb482ae51b7eca217f",
+    "path": "specs/FS-01.1-reset-group.md"
+  },
+  "by": "dara",
+  "data": {
+    "criteria": {
+      "AC1": "0b60c2267a853339a87e5386ea02bf8807f9760b"
+    }
+  },
+  "id": "20261128T141616Z_dara_8de9",
+  "identity": "picker",
+  "project": "SP-043",
+  "target": "FS-01.1",
+  "type": "spec.approved"
+}
